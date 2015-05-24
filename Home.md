@@ -3,4 +3,5 @@
 Here is some key pages:
 
 * Research
+* Project Description
 * General Implementation Details
