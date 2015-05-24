@@ -1,6 +1,6 @@
 ## Welcome to the _auto-quiz-mill_ wiki!
 
-Some ideas about the project:
+Some ideas for the project:
 
 * Questions and Answers
 * time based - points go down as time goes on
