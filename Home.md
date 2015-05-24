@@ -1,4 +1,4 @@
-# Welcome to the _auto-quiz-mill_ wiki!
+## Welcome to the _auto-quiz-mill_ wiki!
 
 Here is some key pages:
 
