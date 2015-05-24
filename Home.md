@@ -1,7 +1,16 @@
 ## Welcome to the _auto-quiz-mill_ wiki!
 
-Here is some key pages:
+Some ideas about the project:
 
-* Research
-* Project Description
-* General Implementation Details
+* Questions and Answers
+* time based - points go down as time goes on
+* Topics: Trending topics/News's trending topics/
+* Leaderboard
+* Linking users -- sharing -- look into facebook, twitter, etc APIs to integrate
+* Question battles (color tabs for placing)
+* Rewards system / badge system / achievements
+* Challenge of the day / leaderboard of the day
+* Question rating -- upvote/downvote question
+* User input : short answer
+* Allow custom questions?
+
