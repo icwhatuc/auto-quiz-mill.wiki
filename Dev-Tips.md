@@ -2,7 +2,7 @@ Add whatever you think others will find useful here.
 
 ## Working with node.js
 
-If developing a node app, use [nodemon] (https://github.com/remy/nodemon) to watch the directory for changes and automatically restart the app on changes.
+If developing a node app, use [nodemon] (http://nodemon.io/) to watch the directory for changes and automatically restart the app on changes.
 
 To install:
 
