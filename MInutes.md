@@ -1,3 +1,5 @@
+Strange... I think I am noticing a rendering issue with that 'i' in the title so that it looks like an 'l' in the chromium browser on ubuntu.
+
 Things to do:
 - Chris should do a 10 min tutorial on markdown - focusing on links, heading, images, and bullet list
 - Chris should bring the unused cell phone for a hot spot
