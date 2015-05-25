@@ -12,12 +12,26 @@ In order to develop the pages, the node.js aspect is available to host a server 
 
 ### Working with React
 
-Since the pages take advantage of Facebook's React, for a better user experience and better performance, render the React code on the server side with [react-tools] (https://www.npmjs.com/package/react-tools).
+Since the majority of the pages will rely on React components, for a better user experience and better performance, render the React code on the server side with [react-tools] (https://www.npmjs.com/package/react-tools).
 
-To install:
+To install (for this and node-sass, you will likely need sudo for the CLI):
 
 `npm install -g react-tools`
 
 To render the react components in `jsx/` to built js files in `js/`:
 
 `jsx -x jsx --watch jsx`
+
+The code will be developed in `jsx/`, but html will call on the rendered js in `js`.
+
+### Working with Sass
+
+Instead of the typical ruby-sass, we are using [node-sass] (https://www.npmjs.com/package/node-sass) (port of [libsass] (https://github.com/sass/libsass))
+
+To install:
+
+`npm install -g node-sass`
+
+To compile the scss code in `scss/` to css in `css/`:
+
+`node-sass -w scss/ -o css/`
