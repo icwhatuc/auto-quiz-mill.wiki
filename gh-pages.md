@@ -14,8 +14,6 @@ In order to develop the pages, the node.js aspect is available to host a server 
 
 Since the pages take advantage of Facebook's React, for a better user experience and better performance, render the React code on the server side with [react-tools] (https://www.npmjs.com/package/react-tools).
 
-#### Installation and Use of react-tools
-
 To install:
 
 `npm install -g react-tools`
