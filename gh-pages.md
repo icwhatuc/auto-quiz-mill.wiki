@@ -2,4 +2,6 @@ The gh-pages branch of the project contains the project github pages as expected
 
 ## Technologies
 
-* React [https://facebook.github.io/react/index.html]
+* [React](https://facebook.github.io/react/index.html)
+* [Sass] (http://sass-lang.com/)
+* [node.js] (https://nodejs.org/)
