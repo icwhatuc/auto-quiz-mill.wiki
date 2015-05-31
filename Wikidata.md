@@ -23,6 +23,12 @@ Whether we create a custom module that has the functionality we need to work wit
 ** anything addition in $opts should be passed directly as parameter to the wikidata API
 * Return value will be AQZ::Wikidata::Entity
 
+#### getTopEntityName($query, $opts)
+
+* Available options should include
+** anything addition in $opts should be passed directly as parameter to the wikidata API
+* Return value will be the string representing the entity name.
+
 #### getEntities($query, $opts)
 
 * Available options should include
@@ -43,11 +49,6 @@ Whether we create a custom module that has the functionality we need to work wit
 ** anything addition in $opts should be passed directly as parameter to the wikidata API
 * Return value will be the string representing the entity name.
 
-#### getTopEntityName($query, $opts)
-
-* Available options should include
-** anything addition in $opts should be passed directly as parameter to the wikidata API
-* Return value will be the string representing the entity name.
 
 ### MediaWiki::Simple::Entity
 
