@@ -61,6 +61,6 @@ Return an url like https://www.wikidata.org/wiki/Q95.
 
 Return the entity id (ex: q95).
 
-#### getProperites
+#### getProperties
 
 Return a hash of property names as keys and the corresponding values.
