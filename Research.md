@@ -2,4 +2,6 @@
 
 * Google hot trends visualization: http://www.google.com/trends/hottrends/visualize?pn=p1
 
-* Source of the google hot trends visualization: http://hawttrends.appspot.com/api/terms/ (appspot is basically google cloud platform where apps can be hosted
+* Source of the google hot trends visualization: http://hawttrends.appspot.com/api/terms/ (appspot is basically google cloud platform where apps can be hosted'
+
+* A great project that will take any question, try understanding the question, and return an answer based on wikidata: https://github.com/Benestar/ask-wikidata
