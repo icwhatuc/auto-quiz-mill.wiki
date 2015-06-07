@@ -26,8 +26,8 @@ Whether we create a custom module that has the functionality we need to work wit
 #### getTopEntity($query, $opts)
 
 * Available options should include
-** raw_data : boolean - if this flag is set then return the exact response from wikidata API
-** anything addition in $opts should be passed directly as parameter to the wikidata API
+ * raw_data : boolean - if this flag is set then return the exact response from wikidata API
+ * anything addition in $opts should be passed directly as parameter to the wikidata API
 * Return value will be Wikidata::Entity
 
 #### getTopEntityName($query, $opts)
