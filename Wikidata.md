@@ -17,9 +17,9 @@ We can use this to transform trending searches, trending twitter topics (which c
 
 ## Custom Modules
 
-Requirements for our MediaWiki::Simple and MediaWiki::Simple::Entity modules are described below.
+Requirements for our Wikidata::API and Wikidata::Entity modules are described below.
 
-### MediaWiki::Simple
+### Wikidata::API
 
 Whether we create a custom module that has the functionality we need to work with wikidata in Perl or python it should support a set of basic functionalities that are documented below.  Perl has MediaWiki::API for which we can just create a custom wrapper
 
@@ -28,7 +28,7 @@ Whether we create a custom module that has the functionality we need to work wit
 * Available options should include
 ** raw_data : boolean - if this flag is set then return the exact response from wikidata API
 ** anything addition in $opts should be passed directly as parameter to the wikidata API
-* Return value will be AQZ::Wikidata::Entity
+* Return value will be Wikidata::Entity
 
 #### getTopEntityName($query, $opts)
 
@@ -41,14 +41,14 @@ Whether we create a custom module that has the functionality we need to work wit
 * Available options should include
 ** raw_data : boolean - if this flag is set then return the exact response from wikidata API
 ** anything addition in $opts should be passed directly as parameter to the wikidata API
-* Return value should be an array of AQZ::Wikidata::Entity objects
+* Return value should be an array of Wikidata::Entity objects
 
 #### getEntityByID($id, $opts)
 
 * Available options should include
 ** raw_data : boolean - if this flag is set then return the exact response from wikidata API
 ** anything addition in $opts should be passed directly as parameter to the wikidata API
-* Return value will be AQZ::Wikidata::Entity
+* Return value will be Wikidata::Entity
 
 #### getEntityNameByID($id, $opts)
 
@@ -57,7 +57,7 @@ Whether we create a custom module that has the functionality we need to work wit
 * Return value will be the string representing the entity name.
 
 
-### MediaWiki::Simple::Entity
+### Wikidata::Entity
 
 This will be a simple representation of the entities.  It will support a list of common things we need from the entities.
 
