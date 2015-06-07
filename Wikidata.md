@@ -8,6 +8,12 @@ Wikidata provides access to structured data much like Freebase which will ultima
 
 We can use this to transform trending searches, trending twitter topics (which can be hash-tags), facets in top NY Times articles into wikidata entities.  These entities have ids (like q95 for Google in the example above) and we can avoid duplication of entities that way.
 
+## Relevant Endpoints
+
+* http://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q95
+* http://www.wikidata.org/w/api.php?action=wbsearchentities&language=en&search=einstein&type=item
+* http://www.wikidata.org/w/api.php?action=wbsearchentities&language=en&search=date%20of%20birth&type=property
+
 ## Custom Modules
 
 Requirements for our MediaWiki::Simple and MediaWiki::Simple::Entity modules are described below.
