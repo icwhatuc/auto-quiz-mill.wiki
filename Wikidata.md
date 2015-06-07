@@ -2,17 +2,18 @@
 
 Wikidata provides access to structured data much like Freebase which will ultimately have its information ported over to Wikidata.  Here is an example of what their data looks like:
 
-* JSON : http://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q95&format=json
-* HTML : https://www.wikidata.org/wiki/Q95
-* JSONFM (instructive and nicer html wrapping the json): http://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q95&format=jsonfm
+* [JSON](http://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q95&format=json)
+* [HTML](https://www.wikidata.org/wiki/Q95)
+* [JSONFM](http://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q95&format=jsonfm)
 
 We can use this to transform trending searches, trending twitter topics (which can be hash-tags), facets in top NY Times articles into wikidata entities.  These entities have ids (like q95 for Google in the example above) and we can avoid duplication of entities that way.
 
 ## Relevant Endpoints
 
-* http://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q95
-* http://www.wikidata.org/w/api.php?action=wbsearchentities&language=en&search=einstein&type=item
-* http://www.wikidata.org/w/api.php?action=wbsearchentities&language=en&search=date%20of%20birth&type=property
+* [Get entity (google)](http://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q95)
+* [Search for entity (einstein)](http://www.wikidata.org/w/api.php?action=wbsearchentities&language=en&search=einstein&type=item)
+* [Search for property (date of birth)](http://www.wikidata.org/w/api.php?action=wbsearchentities&language=en&search=date%20of%20birth&type=property)
+* [Get a entity's property (einstein's date of birth)](http://www.wikidata.org/w/api.php?action=wbgetclaims&entity=q937&property=P569)
 
 ## Custom Modules
 
