@@ -16,3 +16,7 @@ Things to do:
 - Chris got json to be read in python, working on getting the trend->title out of it
 - Useful from Mihir: cat trendExample.txt | python -m json.tool > neat.txt
 - Mihir got the top facets from the NYT article
+
+06/16/15
+- No meeting 06/18; we will try to meet on Sunday; Chris will know his schedule by Friday
+- Goal for Sunday: Save trending topics into the db
