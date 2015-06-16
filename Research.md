@@ -5,3 +5,5 @@
 * Source of the google hot trends visualization: http://hawttrends.appspot.com/api/terms/ (appspot is basically google cloud platform where apps can be hosted'
 
 * A great project that will take any question, try understanding the question, and return an answer based on wikidata: https://github.com/Benestar/ask-wikidata
+
+* Look into using [Heilman's software](http://www.ark.cs.cmu.edu/mheilman/questions/)
