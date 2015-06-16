@@ -18,5 +18,8 @@ Things to do:
 - Mihir got the top facets from the NYT article
 
 06/16/15
-- No meeting 06/18; we will try to meet on Sunday; Chris will know his schedule by Friday
-- Goal for Sunday: Save trending topics into the db
+- No meeting 06/18; we will try to meet on Sunday 1PM; Chris will know his schedule by Friday
+- Goal for Sunday: Save trending topics into the elastic search
+- http://www.ark.cs.cmu.edu/mheilman/questions/
+- Eric - look into java code
+- Find 3 papers and summarize; first come first serve - see what other people selected first
