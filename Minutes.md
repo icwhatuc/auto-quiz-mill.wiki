@@ -23,3 +23,4 @@ Things to do:
 - http://www.ark.cs.cmu.edu/mheilman/questions/
 - Eric - look into java code
 - Find 3 papers and summarize; first come first serve - see what other people selected first
+- Put papers in https://github.com/icwhatuc/auto-quiz-mill/wiki/Research
