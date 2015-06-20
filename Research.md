@@ -4,6 +4,9 @@
 
 * Chris 06/19 - http://www.aclweb.org/anthology/W/W05/W05-02.pdf#page=25
 
+Google Scholar
+https://scholar.google.com/scholar?as_ylo=2015&q=question+generation+nlp&hl=en&as_sdt=0,33&as_vis=1
+
 * A paper from a team that generated quiz questions relying on a knowledge graph.  It incorporated varying levels of difficulty based on the popularity of the entities provided by the KG.  See https://app.box.com/s/shwtop9i5qnb322t6vj9kwx5rm05esr2
 
 * Google hot trends visualization: http://www.google.com/trends/hottrends/visualize?pn=p1
