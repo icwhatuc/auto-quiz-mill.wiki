@@ -38,6 +38,8 @@ Things to do:
 - Gap selection from wikipedia articles?
 - We need words to sentence generator... - start with templates
  - given an entity - generate a question/sentence based on common templates
-- Chris - look into https://code.google.com/p/simplenlg/
+- Chris - look into https://code.google.com/p/simplenlg/ - look into simpleNLG - seems to be useful in combining sentences, but we will need to know the verb
 - Eric - templates
+- Getting the verb from the wikidata properties may need a manual mapping
+- Mihir - finished storing everything in elastic search; expires in a day
 
