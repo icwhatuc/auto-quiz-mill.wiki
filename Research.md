@@ -1,5 +1,6 @@
 06/21:
 - Stats that can be used from wikipedia: https://en.wikipedia.org/wiki/Wikipedia:Statistics
+- simpleNLP: https://github.com/simplenlg/simplenlg
 
 * Chris 06/19 - http://www.www2015.it/documents/proceedings/companion/p113.pdf
 
