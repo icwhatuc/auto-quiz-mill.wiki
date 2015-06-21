@@ -42,4 +42,5 @@ Things to do:
 - Eric - templates
 - Getting the verb from the wikidata properties may need a manual mapping
 - Mihir - finished storing everything in elastic search; expires in a day
+- *** NEXT STEP - find a mapping from wikidata properties to verbs for possible natural language generation or use templates
 
