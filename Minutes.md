@@ -36,4 +36,8 @@ Things to do:
 - We are getting back a lot of facts - only some are valuable; need a way of determine which properties lend themselves to good questions
 - Miraj - Popularity metric - how many incoming links to the page
 - Gap selection from wikipedia articles?
-- We need words to sentence generator...
+- We need words to sentence generator... - start with templates
+ - given an entity - generate a question/sentence based on common templates
+- Chris - look into https://code.google.com/p/simplenlg/
+- Eric - templates
+
