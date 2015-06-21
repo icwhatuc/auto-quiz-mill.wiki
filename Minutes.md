@@ -32,3 +32,8 @@ Things to do:
 - Chris, Eric, and Miraj looking into what tools we can use
 - Use parser to confirm that a question is a question
 - We need to know how they got the popularity information from wikipedia
+- Advantage of a knowledge base is that it's gotta be more accurate than just parsing text and generating questions
+- We are getting back a lot of facts - only some are valuable; need a way of determine which properties lend themselves to good questions
+- Miraj - Popularity metric - how many incoming links to the page
+- Gap selection from wikipedia articles?
+- We need words to sentence generator...
