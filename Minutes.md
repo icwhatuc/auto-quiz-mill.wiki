@@ -1,4 +1,4 @@
-Strange... I think I am noticing a rendering issue with that 'i' in the title so that it looks like an 'l' in the chromium browser on ubuntu.
+Strange... I think I am noticing a rendering issue with that 'i' in the title so that it looks like an 'l' in the chromium browser on ubuntu. Solution is to use a space before the title
 
 Things to do:
 - Chris should do a 10 min tutorial on markdown - focusing on links, heading, images, and bullet list
@@ -24,3 +24,11 @@ Things to do:
 - Eric - look into java code
 - Find 3 papers and summarize; first come first serve - see what other people selected first
 - Put papers in https://github.com/icwhatuc/auto-quiz-mill/wiki/Research
+
+06/21/15
+- Mihir is working on storing everything (google trends, twitter feed, nyt feed + wiki data links) into elastic search
+- One can expire documents in elastic search using _tty
+- using knowledge graph for making questions https://gate.d5.mpi-inf.mpg.de/q2g/q2G.htm
+- Chris, Eric, and Miraj looking into what tools we can use
+- Use parser to confirm that a question is a question
+- We need to know how they got the popularity information from wikipedia
