@@ -1,6 +1,7 @@
 06/21:
 - Stats that can be used from wikipedia: https://en.wikipedia.org/wiki/Wikipedia:Statistics
 - simpleNLP: https://github.com/simplenlg/simplenlg
+- semantics based question generation from sentence: http://cs.jhu.edu/~xuchen/paper/Yao2012DDqg.pdf
 
 06/19
 * Chris 06/19 - http://www.www2015.it/documents/proceedings/companion/p113.pdf
