@@ -2,6 +2,7 @@
 - Stats that can be used from wikipedia: https://en.wikipedia.org/wiki/Wikipedia:Statistics
 - simpleNLP: https://github.com/simplenlg/simplenlg
 
+06/19
 * Chris 06/19 - http://www.www2015.it/documents/proceedings/companion/p113.pdf
 
 * Chris 06/19 - http://www.iro.umontreal.ca/~felipe/TALN2010/Xml/Papers/all/taln2010_submission_172.pdf
