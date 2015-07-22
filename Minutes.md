@@ -44,3 +44,7 @@ Things to do:
 - Mihir - finished storing everything in elastic search; expires in a day
 - *** NEXT STEP - find a mapping from wikidata properties to verbs for possible natural language generation or use templates
 
+07/21/15
+- Had a bit of trouble ssh-ing to Koding, but in the end, just removed existing public keys and added everything anew.
+- Mihir wrote sample queries to get data.
+- Next time, we are going to make sample templates and plan on where to store those templates.
