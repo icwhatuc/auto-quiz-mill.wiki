@@ -20,7 +20,7 @@ To install (for this and node-sass, you will likely need sudo for the CLI):
 
 To render the react components in `jsx/` to built js files in `js/`:
 
-`jsx -x jsx --watch jsx`
+`jsx -x jsx --watch jsx/ js/`
 
 The code will be developed in `jsx/`, but html will call on the rendered js in `js`.
 
