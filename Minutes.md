@@ -48,3 +48,9 @@ Things to do:
 - Had a bit of trouble ssh-ing to Koding, but in the end, just removed existing public keys and added everything anew.
 - Mihir wrote sample queries to get data.
 - Next time, we are going to make sample templates and plan on where to store those templates.
+
+08/04/15
+- Talking about templates
+- We can make basic templates for each category, but we need to figure out the most relevant piece of information
+-  curl -XPOST https://mpetgxg8c4:8sl7z9gaui@quiz-9057819005.us-east-1.bonsai.io/auto-quiz-mill/entities/_search -d @get_all_entities.json | python -m json.tool > all_entities.json
+- working on simple template for people - e.g. He/She was born in ___.
