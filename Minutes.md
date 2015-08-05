@@ -54,3 +54,4 @@ Things to do:
 - We can make basic templates for each category, but we need to figure out the most relevant piece of information
 -  curl -XPOST https://mpetgxg8c4:8sl7z9gaui@quiz-9057819005.us-east-1.bonsai.io/auto-quiz-mill/entities/_search -d @get_all_entities.json | python -m json.tool > all_entities.json
 - working on simple template for people - e.g. He/She was born in ___.
+- Chris is working getting a list of all people via perl from the Elastic Search.
