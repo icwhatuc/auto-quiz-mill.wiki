@@ -64,6 +64,5 @@ Things to do:
 - We need to determine the most useful properties
 - Finished writing getEntityOfType
 - Chris will work on getting record by ID
-- Useful properties can be retrieved in common_props.json
- citizenship
+- Useful properties can be retrieved in common_props.json: citizenship, occupation, sex or gender, date of birth, place of birth, educated at, member of, date of death, employer, member of political party, residence, place of death, member of sports team, spouse, award received, academic degree, handedness, country of origin, participant of, cause of death, student of, field of work, founder 
   
