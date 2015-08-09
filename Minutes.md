@@ -62,3 +62,5 @@ Things to do:
 - Miraj working on issue #11
 - Mihir working on elastic search refactoring - https://github.com/icwhatuc/auto-quiz-mill/issues/11
 - We need to determine the most useful properties
+- Finished writing getEntityOfType
+- Chris will work on getting record by ID
