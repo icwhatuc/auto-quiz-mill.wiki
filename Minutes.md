@@ -64,3 +64,6 @@ Things to do:
 - We need to determine the most useful properties
 - Finished writing getEntityOfType
 - Chris will work on getting record by ID
+- Useful properties can be retrieved in common_props.json
+ - citizenship
+ - 
