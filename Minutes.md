@@ -55,3 +55,10 @@ Things to do:
 -  curl -XPOST https://mpetgxg8c4:8sl7z9gaui@quiz-9057819005.us-east-1.bonsai.io/auto-quiz-mill/entities/_search -d @get_all_entities.json | python -m json.tool > all_entities.json
 - working on simple template for people - e.g. He/She was born in ___.
 - Chris is working getting a list of all people via perl from the Elastic Search.
+
+08/09/15
+- Chris is working getting a list of all people via perl from the Elastic Search.
+- We might want to simplify the game to list additional clues after a few seconds and maybe make it into a sprint game of latest trends?
+- Miraj working on issue #11
+- Mihir working on elastic search refactoring - https://github.com/icwhatuc/auto-quiz-mill/issues/11
+- We need to determine the most useful properties
