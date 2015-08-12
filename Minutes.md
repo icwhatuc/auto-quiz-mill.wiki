@@ -66,3 +66,9 @@ Things to do:
 - Chris will work on getting record by ID
 - Useful properties can be retrieved in common_props.json: citizenship, occupation, sex or gender, date of birth, place of birth, educated at, member of, date of death, employer, member of political party, residence, place of death, member of sports team, spouse, award received, academic degree, handedness, country of origin, participant of, cause of death, student of, field of work, founder 
   
+08/11/15
+- Make groups of information (least to more specific) and randomly select them
+- Writing in js in order to make a webpage better
+- Why did the elastic search data wiped out after 1 day? It was set up that way; we are updating it to 4 weeks
+- Something happened to the perl script to populate things
+- Writing js file to have a proof of concept to print out clues for people
