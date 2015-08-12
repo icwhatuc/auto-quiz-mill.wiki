@@ -72,3 +72,6 @@ Things to do:
 - Why did the elastic search data wiped out after 1 day? It was set up that way; we are updating it to 4 weeks
 - Something happened to the perl script to populate things
 - Writing js file to have a proof of concept to print out clues for people
+- sprintf-js npm
+- need clean up edge cases
+- array.length should be moved outside of for loop?
