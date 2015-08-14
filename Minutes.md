@@ -104,3 +104,5 @@ Tasks
 - ex: This journalist won the Noble Peace Prize
 - also make an interface 
 - end date - 08/27/13
+
+Next meeting - next Tuesday or Sunday
