@@ -75,3 +75,31 @@ Things to do:
 - sprintf-js npm
 - need clean up edge cases
 - array.length should be moved outside of for loop?
+
+08/13/15
+Tasks
+- Eric - build react interface to show clues and an answer and style it;
+- branch is called hinted-question on github
+- modify the react in the jsx folder
+- write a page about using babel to compile the js code - look at gs pages as to how Mihir compiles js
+- see how to compile sass
+- css file should be scss file in the scss folder
+- end date - by next Thursday 8/20
+
+- Chris - 
+- look up node js and get a hello world app set up (suggest for linux machines)
+- write js/perl to store properties/hint phrases/questions into elastic search
+- mapping properties -> phrases
+- set a webpage to
+- set up a user interface to select a property
+1. elastic search mapping for properties
+2. make a html page to select a property
+3. select a property to go to a form page to allow users to modify the sentence/human readable hints
+4. submit - hits another url with the data; node js will listen to the data and will push it to elastic search
+- end date = by following Thurs 08/27
+
+- Mihir - 
+- come up with another way of generating questions
+- phrase templates to make it into sentence
+- ex: This journalist won the Noble Peace Prize
+- also make an interface 
