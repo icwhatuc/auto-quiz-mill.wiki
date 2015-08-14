@@ -103,4 +103,4 @@ Tasks
 - phrase templates to make it into sentence
 - ex: This journalist won the Noble Peace Prize
 - also make an interface 
-- end date - 08/13
+- end date - 08/27/13
