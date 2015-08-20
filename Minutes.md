@@ -105,4 +105,6 @@ Tasks
 - also make an interface 
 - end date - 08/27/13
 
-Next meeting - next Tuesday or Sunday
+08/20/15
+- react, react router, reflux: http://blog.krawaller.se/posts/a-reflux-todomvc-codebase-walkthrough/
+- react getting started: https://facebook.github.io/react/docs/getting-started.html
